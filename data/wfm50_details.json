@@ -6,7 +6,19 @@
     "icon": "items/images/en/arcane_thermodynamic.fee5ae4c83c5147055f21e8168a66429.webp",
     "components": [],
     "fusion_ratio": 21,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 8.3,
+    "p90": -17.0,
+    "v": 2172,
+    "vr": 8.63,
+    "ds": 7.5,
+    "f": 2,
+    "p_max": 172.8,
+    "p90_max": -53.3,
+    "v_max": 766,
+    "vr_max": 12.31,
+    "ds_max": 0.0,
+    "f_max": 2
   },
   "kullervo_prime_set": {
     "desc_fr": "La promesse dorée des origines de Kullervo fut cruellement anéantie par son destin tragique. Rendez-lui sa dignité et guidez-le vers un avenir meilleur.",
@@ -21,8 +33,8 @@
         "qty": 1,
         "p": 10.0,
         "p90": -60.0,
-        "v": 1109,
-        "vr": 6.47,
+        "v": 1117,
+        "vr": 6.52,
         "ds": 0.0,
         "f": 2
       },
@@ -31,10 +43,10 @@
         "n_fr": "Kullervo Prime - Châssis (Schéma)",
         "n_en": "Kullervo Prime Chassis Blueprint",
         "qty": 1,
-        "p": 12.6,
-        "p90": -33.7,
-        "v": 908,
-        "vr": 5.43,
+        "p": 12.4,
+        "p90": -34.7,
+        "v": 951,
+        "vr": 5.68,
         "ds": 0.0,
         "f": 2
       },
@@ -43,11 +55,11 @@
         "n_fr": "Kullervo Prime - Neuroptiques (Schéma)",
         "n_en": "Kullervo Prime Neuroptics Blueprint",
         "qty": 1,
-        "p": 52.6,
-        "p90": -24.9,
-        "v": 1160,
-        "vr": 5.76,
-        "ds": 13.0,
+        "p": 52.4,
+        "p90": -25.1,
+        "v": 1178,
+        "vr": 5.85,
+        "ds": 12.0,
         "f": 2
       },
       {
@@ -57,14 +69,20 @@
         "qty": 1,
         "p": 9.4,
         "p90": -53.0,
-        "v": 1018,
-        "vr": 5.95,
+        "v": 1043,
+        "vr": 6.1,
         "ds": 0.0,
         "f": 2
       }
     ],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 102.7,
+    "p90": -39.6,
+    "v": 1749,
+    "vr": 4.64,
+    "ds": 3.9,
+    "f": 2
   },
   "melee_riven_mod_veiled": {
     "desc_fr": "",
@@ -73,7 +91,13 @@
     "icon": "items/images/en/melee_riven_mod_(veiled).a04511643f40ae463121e146f7327d4b.webp",
     "components": [],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 7.7,
+    "p90": 8.5,
+    "v": 1697,
+    "vr": 1.07,
+    "ds": 54.0,
+    "f": 3
   },
   "caustic_scope": {
     "desc_fr": "+60% Corrosif\n+40% de Chances de Critique",
@@ -82,7 +106,19 @@
     "icon": "items/images/en/caustic_scope.28b6dee97e777b42500e7f26cd039d4c.webp",
     "components": [],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 10.9,
+    "p90": -74.4,
+    "v": 1533,
+    "vr": 11.04,
+    "ds": 1.0,
+    "f": 1,
+    "p_max": 65.4,
+    "p90_max": -9.8,
+    "v_max": 11,
+    "vr_max": 0.33,
+    "ds_max": 59.3,
+    "f_max": 1
   },
   "caustic_reach": {
     "desc_fr": "+60% Corrosif\n+1 Portée",
@@ -91,7 +127,19 @@
     "icon": "items/images/en/caustic_reach.90d81c088d15d7749cd09aa8c0019d1c.webp",
     "components": [],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 9.2,
+    "p90": -81.6,
+    "v": 1284,
+    "vr": 11.38,
+    "ds": 0.4,
+    "f": 1,
+    "p_max": 12.6,
+    "p90_max": -82.0,
+    "v_max": 71,
+    "vr_max": 3.07,
+    "ds_max": 4.3,
+    "f_max": 1
   },
   "caustic_trigger": {
     "desc_fr": "+60% Corrosif\n+40% Cadence de Tir",
@@ -100,7 +148,19 @@
     "icon": "items/images/en/caustic_trigger.e0aa0a2c2acc71f28522219bf023d883.webp",
     "components": [],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 9.3,
+    "p90": -85.7,
+    "v": 1289,
+    "vr": 12.4,
+    "ds": 0.0,
+    "f": 1,
+    "p_max": 22.2,
+    "p90_max": -77.8,
+    "v_max": 18,
+    "vr_max": 0.92,
+    "ds_max": 13.6,
+    "f_max": 1
   },
   "caustic_ravage": {
     "desc_fr": "+60% Corrosif\n+40% de Dégâts Critiques",
@@ -109,7 +169,19 @@
     "icon": "items/images/en/caustic_ravage.39acbdc233a0616380583dbf06c23524.webp",
     "components": [],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 9.1,
+    "p90": -74.4,
+    "v": 1142,
+    "vr": 11.33,
+    "ds": 0.3,
+    "f": 2,
+    "p_max": 16.8,
+    "p90_max": -58.0,
+    "v_max": 18,
+    "vr_max": 1.1,
+    "ds_max": 17.0,
+    "f_max": 2
   },
   "arcane_hot_shot": {
     "desc_fr": "Gagnez 6% de Chances de Critique avec votre arme pendant 10s lorsque vous utilisez des Pouvoirs pour infliger des Effets de Statut de Feu aux ennemis. Nombre maximal de cumuls: 50.\n+1 Réanimation Arcane",
@@ -118,7 +190,19 @@
     "icon": "items/images/en/arcane_hot_shot.df39dd3a81ce179165c127edfc1909d7.webp",
     "components": [],
     "fusion_ratio": 21,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 10.6,
+    "p90": -40.4,
+    "v": 1133,
+    "vr": 1.06,
+    "ds": 8.6,
+    "f": 3,
+    "p_max": 252.9,
+    "p90_max": -36.1,
+    "v_max": 362,
+    "vr_max": 1.29,
+    "ds_max": 23.8,
+    "f_max": 3
   },
   "pistol_riven_mod_veiled": {
     "desc_fr": "",
@@ -127,7 +211,13 @@
     "icon": "items/images/en/pistol_riven_mod_(veiled).a04511643f40ae463121e146f7327d4b.webp",
     "components": [],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 8.7,
+    "p90": 33.8,
+    "v": 1166,
+    "vr": 1.1,
+    "ds": 76.4,
+    "f": 3
   },
   "sensate_strike": {
     "desc_fr": "+90% de Dégâts <DT_SENTIENT_COLOR>Tau",
@@ -136,7 +226,19 @@
     "icon": "items/images/en/sensate_strike.381360652da05024f9728d28635901ec.webp",
     "components": [],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 9.3,
+    "p90": -81.4,
+    "v": 973,
+    "vr": 7.61,
+    "ds": 3.1,
+    "f": 1,
+    "p_max": 13.5,
+    "p90_max": -82.0,
+    "v_max": 100,
+    "vr_max": 6.13,
+    "ds_max": 5.4,
+    "f_max": 1
   },
   "arcane_sculptor": {
     "desc_fr": "Lors de la création d'un objet avec des Pouvoirs: les lancements ont 175% d'Efficacité de Pouvoir pendant 12s. +1 Réanimation Arcane\n+1 Réanimation Arcane",
@@ -145,7 +247,19 @@
     "icon": "items/images/en/arcane_sculptor.d297b53115a74fbad65dd1937163e7eb.webp",
     "components": [],
     "fusion_ratio": 21,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 8.4,
+    "p90": -7.2,
+    "v": 945,
+    "vr": 1.36,
+    "ds": 13.3,
+    "f": 3,
+    "p_max": 166.4,
+    "p90_max": -11.6,
+    "v_max": 657,
+    "vr_max": 1.17,
+    "ds_max": 21.5,
+    "f_max": 3
   },
   "overkill": {
     "desc_fr": "+180% de Dégâts aux Points Faibles\n+60% Poison",
@@ -154,7 +268,19 @@
     "icon": "items/images/en/overkill.160d9fa0694232019d8465acff759711.webp",
     "components": [],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 15.8,
+    "p90": -36.8,
+    "v": 866,
+    "vr": 15.23,
+    "ds": 29.2,
+    "f": 2,
+    "p_max": 19.8,
+    "p90_max": -34.0,
+    "v_max": 152,
+    "vr_max": 18.84,
+    "ds_max": 2.9,
+    "f_max": 2
   },
   "shotgun_chipflip": {
     "desc_fr": "Coups aux Points Faibles avec 3 plombs: +150% de Chances de Coup Critique pendant 5s.\nCoups hors Points Faibles avec 3 plombs: +150% de Dégâts de Coup Critique pendant 5s",
@@ -163,7 +289,19 @@
     "icon": "items/images/en/shotgun_chipflip.b5655eb4fac975c70d4c715b84cec799.webp",
     "components": [],
     "fusion_ratio": 21,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 6.8,
+    "p90": -47.7,
+    "v": 850,
+    "vr": 4.44,
+    "ds": 0.0,
+    "f": 2,
+    "p_max": 136.3,
+    "p90_max": -65.9,
+    "v_max": 325,
+    "vr_max": 11.42,
+    "ds_max": 0.0,
+    "f_max": 2
   },
   "rifle_riven_mod_veiled": {
     "desc_fr": "",
@@ -172,7 +310,13 @@
     "icon": "items/images/en/rifle_riven_mod_(veiled).efa7515ed4b28b90fcde3b230701034b.png",
     "components": [],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 9.4,
+    "p90": -9.6,
+    "v": 886,
+    "vr": 0.89,
+    "ds": 23.3,
+    "f": 3
   },
   "sensate_rounds": {
     "desc_fr": "+90% de Dégâts <DT_SENTIENT_COLOR>Tau",
@@ -181,7 +325,19 @@
     "icon": "items/images/en/sensate_rounds.381360652da05024f9728d28635901ec.webp",
     "components": [],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 7.5,
+    "p90": -81.2,
+    "v": 822,
+    "vr": 9.6,
+    "ds": 1.5,
+    "f": 1,
+    "p_max": 11.7,
+    "p90_max": -74.0,
+    "v_max": 81,
+    "vr_max": 11.46,
+    "ds_max": 4.9,
+    "f_max": 2
   },
   "point_attraction": {
     "desc_fr": "Les coups aux Points Faibles appliquent un Effet de Statut du Néant avec une durée de 2s.",
@@ -190,7 +346,19 @@
     "icon": "items/images/en/point_attraction.a88900a873b83b6016f23c10da6644e3.webp",
     "components": [],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 16.7,
+    "p90": -58.2,
+    "v": 816,
+    "vr": 15.26,
+    "ds": 10.4,
+    "f": 2,
+    "p_max": 19.7,
+    "p90_max": -29.6,
+    "v_max": 116,
+    "vr_max": 20.8,
+    "ds_max": 36.2,
+    "f_max": 2
   },
   "sensate_shot": {
     "desc_fr": "+90% de Dégâts <DT_SENTIENT_COLOR>Tau",
@@ -199,7 +367,19 @@
     "icon": "items/images/en/sensate_shot.381360652da05024f9728d28635901ec.webp",
     "components": [],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 9.0,
+    "p90": -64.0,
+    "v": 815,
+    "vr": 8.12,
+    "ds": 0.0,
+    "f": 2,
+    "p_max": 12.3,
+    "p90_max": -50.8,
+    "v_max": 108,
+    "vr_max": 11.38,
+    "ds_max": 9.3,
+    "f_max": 2
   },
   "molt_augmented": {
     "desc_fr": "Sur Élimination:\n+0.24% Puissance de Pouvoir. Cumulable jusqu'à 250x.\n+1 Réanimation Arcane\n+1 Réanimation Arcane",
@@ -208,7 +388,19 @@
     "icon": "items/images/en/molt_augmented.9def654a0d24b7f085940dfc8ef843b5.png",
     "components": [],
     "fusion_ratio": 21,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 2.7,
+    "p90": 3.8,
+    "v": 773,
+    "vr": 1.11,
+    "ds": 70.0,
+    "f": 3,
+    "p_max": 36.1,
+    "p90_max": -18.3,
+    "v_max": 436,
+    "vr_max": 1.08,
+    "ds_max": 40.7,
+    "f_max": 3
   },
   "arcane_glacier": {
     "desc_fr": "Sur Statut de Glace des Pouvoirs:\nPendant 7s, +60% de Dégâts de Pouvoir sur les cibles affectées par un Statut de Glace.\n+1 Réanimation Arcane\n+1 Réanimation Arcane",
@@ -217,7 +409,19 @@
     "icon": "items/images/en/arcane_glacier.d42895543c9cd799204a9767014da9db.webp",
     "components": [],
     "fusion_ratio": 21,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 14.2,
+    "p90": -29.0,
+    "v": 800,
+    "vr": 16.48,
+    "ds": 3.3,
+    "f": 2,
+    "p_max": 384.5,
+    "p90_max": -61.6,
+    "v_max": 113,
+    "vr_max": 21.37,
+    "ds_max": 0.0,
+    "f_max": 2
   },
   "citrine_prime_set": {
     "desc_fr": "La citadelle cristalline. Citrine Prime captive par son éclat raffiné, ses gemmes brillantes serties dans le plus fin des filigranes d'or.",
@@ -230,11 +434,11 @@
         "n_fr": "Citrine Prime (Schéma)",
         "n_en": "Citrine Prime Blueprint",
         "qty": 1,
-        "p": 12.3,
-        "p90": -57.6,
-        "v": 162,
-        "vr": 0.29,
-        "ds": 12.1,
+        "p": 12.4,
+        "p90": -57.2,
+        "v": 172,
+        "vr": 0.3,
+        "ds": 12.6,
         "f": 3
       },
       {
@@ -242,11 +446,11 @@
         "n_fr": "Citrine Prime - Châssis (Schéma)",
         "n_en": "Citrine Prime Chassis Blueprint",
         "qty": 1,
-        "p": 5.0,
-        "p90": -78.3,
-        "v": 173,
+        "p": 5.1,
+        "p90": -77.8,
+        "v": 174,
         "vr": 0.37,
-        "ds": 0.0,
+        "ds": 0.6,
         "f": 3
       },
       {
@@ -254,11 +458,11 @@
         "n_fr": "Citrine Prime - Neuroptiques (Schéma)",
         "n_en": "Citrine Prime Neuroptics Blueprint",
         "qty": 1,
-        "p": 25.5,
-        "p90": -57.5,
-        "v": 400,
-        "vr": 0.59,
-        "ds": 6.8,
+        "p": 25.4,
+        "p90": -57.7,
+        "v": 411,
+        "vr": 0.61,
+        "ds": 6.5,
         "f": 3
       },
       {
@@ -266,16 +470,22 @@
         "n_fr": "Citrine Prime - Systèmes (Schéma)",
         "n_en": "Citrine Prime Systems Blueprint",
         "qty": 1,
-        "p": 5.4,
-        "p90": -71.6,
-        "v": 233,
-        "vr": 0.47,
-        "ds": 2.9,
+        "p": 5.3,
+        "p90": -72.1,
+        "v": 239,
+        "vr": 0.49,
+        "ds": 2.1,
         "f": 3
       }
     ],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 61.1,
+    "p90": -61.8,
+    "v": 705,
+    "vr": 0.65,
+    "ds": 10.1,
+    "f": 3
   },
   "sensate_shell": {
     "desc_fr": "+90% de Dégâts <DT_SENTIENT_COLOR>Tau",
@@ -284,7 +494,19 @@
     "icon": "items/images/en/sensate_shell.381360652da05024f9728d28635901ec.webp",
     "components": [],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 4.9,
+    "p90": -80.4,
+    "v": 665,
+    "vr": 8.78,
+    "ds": 0.0,
+    "f": 1,
+    "p_max": 9.6,
+    "p90_max": -68.0,
+    "v_max": 67,
+    "vr_max": 14.15,
+    "ds_max": 0.0,
+    "f_max": 2
   },
   "arcane_pistoleer": {
     "desc_fr": "Sur élimination au Pistolet via Point Faible:\n60% de chances de: Munitions Infinies pendant 12s\n+1 Réanimation Arcane\n+1 Réanimation Arcane",
@@ -293,7 +515,19 @@
     "icon": "items/images/en/arcane_pistoleer.bedeb0f2ceb9e91f99f682b990c09648.png",
     "components": [],
     "fusion_ratio": 21,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 3.6,
+    "p90": 12.5,
+    "v": 601,
+    "vr": 1.91,
+    "ds": 73.3,
+    "f": 3,
+    "p_max": 50.6,
+    "p90_max": 10.2,
+    "v_max": 558,
+    "vr_max": 2.27,
+    "ds_max": 58.9,
+    "f_max": 3
   },
   "arcane_excision": {
     "desc_fr": "Sur Dégâts Tranchants des Pouvoirs: +12% de Régénération de Santé/s pendant 6s.\n+1 Réanimation Arcane\n+1 Réanimation Arcane",
@@ -302,7 +536,19 @@
     "icon": "items/images/en/arcane_excision.3b8b83680066472127d8b90da99dc5a4.webp",
     "components": [],
     "fusion_ratio": 21,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 14.3,
+    "p90": -4.7,
+    "v": 516,
+    "vr": 9.21,
+    "ds": 2.1,
+    "f": 2,
+    "p_max": 371.1,
+    "p90_max": -38.1,
+    "v_max": 74,
+    "vr_max": 18.6,
+    "ds_max": 0.1,
+    "f_max": 2
   },
   "shotgun_riven_mod_veiled": {
     "desc_fr": "",
@@ -311,7 +557,13 @@
     "icon": "items/images/en/shotgun_riven_mod_(veiled).a04511643f40ae463121e146f7327d4b.webp",
     "components": [],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 8.3,
+    "p90": -6.7,
+    "v": 546,
+    "vr": 1.21,
+    "ds": 71.7,
+    "f": 3
   },
   "cascadia_flare": {
     "desc_fr": "Sur Effet de Statut de Feu:\n+12% de Dégâts pendant 10s. Cumulable jusqu'à 480%.",
@@ -320,7 +572,19 @@
     "icon": "items/images/en/cascadia_flare.256fbbf670c8acdcc8468ed035cc6efe.png",
     "components": [],
     "fusion_ratio": 21,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 2.0,
+    "p90": -20.0,
+    "v": 502,
+    "vr": 1.92,
+    "ds": 100.0,
+    "f": 3,
+    "p_max": 30.0,
+    "p90_max": -1.6,
+    "v_max": 247,
+    "vr_max": 1.39,
+    "ds_max": 60.0,
+    "f_max": 3
   },
   "rauta_prime_set": {
     "desc_fr": "Le fer du Fusil à Pompe emblématique de Kullervo Prime est transmuté en or étincelant, offrant une augmentation considérable des Chances de Statut et de la Taille du Chargeur.",
@@ -335,8 +599,8 @@
         "qty": 1,
         "p": 7.1,
         "p90": -45.4,
-        "v": 172,
-        "vr": 6.07,
+        "v": 180,
+        "vr": 6.35,
         "ds": 15.7,
         "f": 2
       },
@@ -347,8 +611,8 @@
         "qty": 1,
         "p": 15.1,
         "p90": -39.6,
-        "v": 329,
-        "vr": 8.57,
+        "v": 342,
+        "vr": 8.91,
         "ds": 1.0,
         "f": 2
       },
@@ -357,11 +621,11 @@
         "n_fr": "Rauta Prime - Culasse",
         "n_en": "Rauta Prime Receiver",
         "qty": 1,
-        "p": 25.5,
-        "p90": -48.5,
-        "v": 346,
-        "vr": 7.92,
-        "ds": 2.0,
+        "p": 25.4,
+        "p90": -48.7,
+        "v": 353,
+        "vr": 8.08,
+        "ds": 1.6,
         "f": 2
       },
       {
@@ -369,16 +633,22 @@
         "n_fr": "Rauta Prime - Crosse",
         "n_en": "Rauta Prime Stock",
         "qty": 1,
-        "p": 18.6,
-        "p90": -25.6,
-        "v": 336,
-        "vr": 8.06,
-        "ds": 8.6,
+        "p": 18.7,
+        "p90": -25.2,
+        "v": 337,
+        "vr": 8.08,
+        "ds": 10.0,
         "f": 2
       }
     ],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 88.5,
+    "p90": -44.7,
+    "v": 518,
+    "vr": 6.0,
+    "ds": 0.0,
+    "f": 2
   },
   "vitrica_prime_set": {
     "desc_fr": "La redoutable lame de Nihil, désormais ornée d'or Orokin, partage la chance de rédemption de Kullervo Prime.",
@@ -391,11 +661,11 @@
         "n_fr": "Vitrica Prime - Lame",
         "n_en": "Vitrica Prime Blade",
         "qty": 1,
-        "p": 11.6,
-        "p90": -65.9,
-        "v": 328,
-        "vr": 7.27,
-        "ds": 2.6,
+        "p": 11.5,
+        "p90": -66.2,
+        "v": 320,
+        "vr": 7.09,
+        "ds": 2.2,
         "f": 2
       },
       {
@@ -403,11 +673,11 @@
         "n_fr": "Vitrica Prime (Schéma)",
         "n_en": "Vitrica Prime Blueprint",
         "qty": 1,
-        "p": 9.1,
-        "p90": -54.5,
-        "v": 304,
-        "vr": 7.36,
-        "ds": 0.9,
+        "p": 9.2,
+        "p90": -54.0,
+        "v": 307,
+        "vr": 7.44,
+        "ds": 1.8,
         "f": 2
       },
       {
@@ -415,16 +685,22 @@
         "n_fr": "Vitrica Prime - Manche",
         "n_en": "Vitrica Prime Handle",
         "qty": 1,
-        "p": 21.0,
-        "p90": -12.5,
-        "v": 325,
-        "vr": 8.14,
-        "ds": 10.0,
+        "p": 20.8,
+        "p90": -13.3,
+        "v": 320,
+        "vr": 8.01,
+        "ds": 8.0,
         "f": 2
       }
     ],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 64.8,
+    "p90": -38.3,
+    "v": 496,
+    "vr": 5.77,
+    "ds": 10.7,
+    "f": 2
   },
   "axi_k14_relic": {
     "desc_fr": "Un artefact contenant des secrets Orokins. Il ne peut être ouvert qu'avec la puissance du Néant.",
@@ -433,7 +709,13 @@
     "icon": "items/images/en/axi_k14_relic.a5484024a9f5498b339499cd10cb825f.webp",
     "components": [],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 11.9,
+    "p90": -60.3,
+    "v": 513,
+    "vr": 7.18,
+    "ds": 0.0,
+    "f": 2
   },
   "voruna_prime_set": {
     "desc_fr": "Splendeur et férocité atteignent leur paroxysme sauvage avec Voruna Prime. Bien qu'exaltée par l'or Orokin, elle est plus redoutable que jamais.",
@@ -446,11 +728,11 @@
         "n_fr": "Voruna Prime (Schéma)",
         "n_en": "Voruna Prime Blueprint",
         "qty": 1,
-        "p": 19.2,
-        "p90": -10.7,
-        "v": 185,
-        "vr": 0.7,
-        "ds": 44.0,
+        "p": 19.1,
+        "p90": -11.2,
+        "v": 194,
+        "vr": 0.73,
+        "ds": 42.0,
         "f": 3
       },
       {
@@ -460,7 +742,7 @@
         "qty": 1,
         "p": 4.2,
         "p90": -51.2,
-        "v": 98,
+        "v": 97,
         "vr": 0.59,
         "ds": 3.3,
         "f": 3
@@ -472,8 +754,8 @@
         "qty": 1,
         "p": 2.2,
         "p90": -24.1,
-        "v": 96,
-        "vr": 0.73,
+        "v": 91,
+        "vr": 0.69,
         "ds": 20.0,
         "f": 2
       },
@@ -484,14 +766,20 @@
         "qty": 1,
         "p": 7.2,
         "p90": -10.0,
-        "v": 133,
-        "vr": 0.52,
+        "v": 130,
+        "vr": 0.51,
         "ds": 30.0,
         "f": 3
       }
     ],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 33.5,
+    "p90": -16.2,
+    "v": 489,
+    "vr": 1.01,
+    "ds": 35.0,
+    "f": 3
   },
   "melee_influence": {
     "desc_fr": "Sur Statut Électrique en Mêlée: 20% de chances que les Effets de Statut de Mêlée Élémentaires s'appliquent aux ennemis à moins de 20m pendant 18s. Ne peut pas être réactivé tant que l'effet est actif.",
@@ -500,7 +788,19 @@
     "icon": "items/images/en/melee_influence.b22232a58406e5feeb8bbe94c07c18d2.webp",
     "components": [],
     "fusion_ratio": 21,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 2.1,
+    "p90": -40.0,
+    "v": 550,
+    "vr": 1.34,
+    "ds": 5.0,
+    "f": 2,
+    "p_max": 27.1,
+    "p90_max": -57.6,
+    "v_max": 389,
+    "vr_max": 1.27,
+    "ds_max": 7.6,
+    "f_max": 3
   },
   "styanax_prime_set": {
     "desc_fr": "Bouclier des innocents, lance de justice, Styanax Prime résiste à la tyrannie.",
@@ -515,8 +815,8 @@
         "qty": 1,
         "p": 3.8,
         "p90": -67.2,
-        "v": 97,
-        "vr": 0.7,
+        "v": 99,
+        "vr": 0.72,
         "ds": 11.4,
         "f": 3
       },
@@ -527,8 +827,8 @@
         "qty": 1,
         "p": 4.3,
         "p90": -18.9,
-        "v": 133,
-        "vr": 0.89,
+        "v": 141,
+        "vr": 0.95,
         "ds": 30.0,
         "f": 3
       },
@@ -537,11 +837,11 @@
         "n_fr": "Styanax Prime - Neuroptiques (Schéma)",
         "n_en": "Styanax Prime Neuroptics Blueprint",
         "qty": 1,
-        "p": 10.8,
-        "p90": -12.9,
-        "v": 232,
-        "vr": 0.89,
-        "ds": 16.0,
+        "p": 10.7,
+        "p90": -13.7,
+        "v": 235,
+        "vr": 0.91,
+        "ds": 14.0,
         "f": 3
       },
       {
@@ -551,14 +851,20 @@
         "qty": 1,
         "p": 4.4,
         "p90": -29.0,
-        "v": 144,
-        "vr": 0.86,
+        "v": 134,
+        "vr": 0.8,
         "ds": 20.0,
         "f": 3
       }
     ],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 30.8,
+    "p90": -24.5,
+    "v": 485,
+    "vr": 0.93,
+    "ds": 5.7,
+    "f": 3
   },
   "secondary_enervate": {
     "desc_fr": "Sur coup: augmentation des Chances de Critique de 10%. Se réinitialise après 6 Critiques Majeurs.",
@@ -567,7 +873,19 @@
     "icon": "items/images/en/secondary_enervate.31cbd610437d749867930717152f199c.webp",
     "components": [],
     "fusion_ratio": 21,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 1.9,
+    "p90": 4.6,
+    "v": 473,
+    "vr": 1.19,
+    "ds": 50.0,
+    "f": 3,
+    "p_max": 25.5,
+    "p90_max": -5.2,
+    "v_max": 279,
+    "vr_max": 0.98,
+    "ds_max": 35.7,
+    "f_max": 3
   },
   "lavos_prime_set": {
     "desc_fr": "Certaines Warframes étaient Prime dès le départ. D'autres ont évolué. Lavos, le maître de la transmutation, ne s'est incliné devant personne alors qu'il forgeait son propre chemin vers la bravoure.",
@@ -582,8 +900,8 @@
         "qty": 1,
         "p": 2.6,
         "p90": -49.0,
-        "v": 48,
-        "vr": 0.6,
+        "v": 50,
+        "vr": 0.62,
         "ds": 30.0,
         "f": 3
       },
@@ -592,11 +910,11 @@
         "n_fr": "Lavos Prime - Châssis (Schéma)",
         "n_en": "Lavos Prime Chassis Blueprint",
         "qty": 1,
-        "p": 2.0,
-        "p90": -13.0,
-        "v": 27,
-        "vr": 0.56,
-        "ds": 100.0,
+        "p": 1.9,
+        "p90": -17.4,
+        "v": 26,
+        "vr": 0.54,
+        "ds": 90.0,
         "f": 2
       },
       {
@@ -604,10 +922,10 @@
         "n_fr": "Lavos Prime - Neuroptiques (Schéma)",
         "n_en": "Lavos Prime Neuroptics Blueprint",
         "qty": 1,
-        "p": 3.8,
-        "p90": -41.5,
-        "v": 61,
-        "vr": 0.57,
+        "p": 3.9,
+        "p90": -40.0,
+        "v": 64,
+        "vr": 0.6,
         "ds": 0.0,
         "f": 3
       },
@@ -618,14 +936,20 @@
         "qty": 1,
         "p": 9.6,
         "p90": -10.3,
-        "v": 131,
-        "vr": 0.66,
+        "v": 143,
+        "vr": 0.72,
         "ds": 15.0,
         "f": 3
       }
     ],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 20.1,
+    "p90": -23.6,
+    "v": 462,
+    "vr": 1.11,
+    "ds": 2.0,
+    "f": 2
   },
   "focus_fire": {
     "desc_fr": "+180% de Dégâts aux Points Faibles\n+60% Électrique",
@@ -634,7 +958,19 @@
     "icon": "items/images/en/focus_fire.ced61c8743755d0d15b995b3be482ac5.webp",
     "components": [],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 20.7,
+    "p90": -79.3,
+    "v": 456,
+    "vr": 13.55,
+    "ds": 6.7,
+    "f": 1,
+    "p_max": 28.8,
+    "p90_max": -71.2,
+    "v_max": 75,
+    "vr_max": 16.0,
+    "ds_max": 9.9,
+    "f_max": 2
   },
   "arcane_persistence": {
     "desc_fr": "Supprime tous les Boucliers. Si l'Armure est supérieure à 700: les Dégâts subis ne peuvent pas dépasser 500 de Dégâts/s. Les Effets de Statut Magnétique et des Bulles Zéro désactivent cette protection.\n+1 Réanimation Arcane\n+1 Réanimation Arcane",
@@ -643,7 +979,19 @@
     "icon": "items/images/en/arcane_persistence.951884e1307166dca7bc6b504abfb37f.webp",
     "components": [],
     "fusion_ratio": 21,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 2.9,
+    "p90": 4.2,
+    "v": 443,
+    "vr": 1.68,
+    "ds": 90.0,
+    "f": 3,
+    "p_max": 40.5,
+    "p90_max": 15.7,
+    "v_max": 477,
+    "vr_max": 1.52,
+    "ds_max": 40.6,
+    "f_max": 3
   },
   "crack_shot": {
     "desc_fr": "+180% de Dégâts aux Points Faibles\n+60% Glace",
@@ -652,7 +1000,19 @@
     "icon": "items/images/en/crack_shot.b6e4bbd34f8f1413f5d165969abad230.webp",
     "components": [],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 19.4,
+    "p90": -0.5,
+    "v": 476,
+    "vr": 11.59,
+    "ds": 20.0,
+    "f": 2,
+    "p_max": 24.0,
+    "p90_max": -90.4,
+    "v_max": 48,
+    "vr_max": 9.23,
+    "ds_max": 1.7,
+    "f_max": 1
   },
   "primary_deadhead": {
     "desc_fr": "Sur élimination via Point Faible:\n+120% de Dégâts pendant 24s. Cumulable jusqu'à 3x.\n+30% au Multi. de Tir à la tête\n-50% de Recul de l'Arme\n+30% au Multi. de Tir à la tête\n-50% de Recul de l'Arme",
@@ -661,7 +1021,19 @@
     "icon": "items/images/en/primary_deadhead.75738d3c111067da8e673bf8000a6710.png",
     "components": [],
     "fusion_ratio": 21,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 1.0,
+    "p90": -37.5,
+    "v": 435,
+    "vr": 1.18,
+    "ds": 0.0,
+    "f": 2,
+    "p_max": 11.4,
+    "p90_max": -21.4,
+    "v_max": 194,
+    "vr_max": 1.29,
+    "ds_max": 28.0,
+    "f_max": 2
   },
   "caliban_prime_set": {
     "desc_fr": "Forgé pour célébrer la paix bien trop brève entre les Orokins et les Sentients, Caliban Prime est un véritable chef-d'œuvre collaboratif. L'héritier des royaumes jumeaux s'élève dans une tenue dorée royale.",
@@ -688,8 +1060,8 @@
         "qty": 1,
         "p": 2.2,
         "p90": -18.5,
-        "v": 53,
-        "vr": 0.88,
+        "v": 54,
+        "vr": 0.89,
         "ds": 20.0,
         "f": 2
       },
@@ -700,8 +1072,8 @@
         "qty": 1,
         "p": 9.1,
         "p90": -20.9,
-        "v": 227,
-        "vr": 1.05,
+        "v": 233,
+        "vr": 1.08,
         "ds": 22.0,
         "f": 3
       },
@@ -710,16 +1082,22 @@
         "n_fr": "Caliban Prime - Systèmes (Schéma)",
         "n_en": "Caliban Prime Systems Blueprint",
         "qty": 1,
-        "p": 10.0,
-        "p90": -32.4,
-        "v": 221,
-        "vr": 0.88,
+        "p": 9.9,
+        "p90": -33.1,
+        "v": 218,
+        "vr": 0.87,
         "ds": 0.0,
         "f": 2
       }
     ],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 23.9,
+    "p90": -25.8,
+    "v": 412,
+    "vr": 1.0,
+    "ds": 9.0,
+    "f": 3
   },
   "synergized_prospectus": {
     "desc_fr": "Tire une étincelle qui cherche l'ennemi le plus proche dans les 30m, infligeant 300 points de Dégâts Électriques dans un rayon de 10m. L'étincelle ricoche jusqu'à 7 fois, cherchant l'ennemi le plus proche dans les 30m.",
@@ -728,7 +1106,19 @@
     "icon": "items/images/en/synergized_prospectus.561ff3bdd2f876c1a260355ca566047f.png",
     "components": [],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 36.2,
+    "p90": -8.1,
+    "v": 409,
+    "vr": 4.76,
+    "ds": 62.4,
+    "f": 3,
+    "p_max": 41.3,
+    "p90_max": -17.4,
+    "v_max": 136,
+    "vr_max": 7.19,
+    "ds_max": 43.8,
+    "f_max": 3
   },
   "gyre_prime_set": {
     "desc_fr": "Des circuits dorés activent et dynamisent des mouvements frénétiques résonnant à travers les âges. Dansez pour l'éternité avec Gyre Prime.",
@@ -741,11 +1131,11 @@
         "n_fr": "Gyre Prime (Schéma)",
         "n_en": "Gyre Prime Blueprint",
         "qty": 1,
-        "p": 4.7,
-        "p90": 23.7,
-        "v": 136,
-        "vr": 1.09,
-        "ds": 35.0,
+        "p": 4.6,
+        "p90": 21.1,
+        "v": 141,
+        "vr": 1.13,
+        "ds": 30.0,
         "f": 2
       },
       {
@@ -765,11 +1155,11 @@
         "n_fr": "Gyre Prime - Neuroptiques (Schéma)",
         "n_en": "Gyre Prime Neuroptics Blueprint",
         "qty": 1,
-        "p": 8.5,
-        "p90": -3.4,
-        "v": 191,
-        "vr": 0.92,
-        "ds": 25.0,
+        "p": 8.6,
+        "p90": -2.3,
+        "v": 193,
+        "vr": 0.93,
+        "ds": 30.0,
         "f": 3
       },
       {
@@ -779,14 +1169,20 @@
         "qty": 1,
         "p": 2.1,
         "p90": -38.2,
-        "v": 48,
-        "vr": 0.74,
+        "v": 50,
+        "vr": 0.77,
         "ds": 5.0,
         "f": 2
       }
     ],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 20.4,
+    "p90": -40.7,
+    "v": 410,
+    "vr": 1.12,
+    "ds": 4.0,
+    "f": 2
   },
   "companion_weapon_riven_mod_veiled": {
     "desc_fr": "Un mod Riven compatible avec les armes utilisées par les Compagnons Robotiques",
@@ -795,7 +1191,13 @@
     "icon": "items/images/en/companion_weapon_riven_mod_(veiled).43633261c8ac6836608f58b37f8c9eaa.webp",
     "components": [],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 46.4,
+    "p90": 25.7,
+    "v": 403,
+    "vr": 2.16,
+    "ds": 84.2,
+    "f": 3
   },
   "neo_h5_relic": {
     "desc_fr": "Un artefact contenant des secrets Orokins. Il ne peut être ouvert qu'avec la puissance du Néant.",
@@ -804,7 +1206,13 @@
     "icon": "items/images/en/neo_h5_relic.08a3b3471bad10b739bd40b1236505c6.webp",
     "components": [],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 2.9,
+    "p90": -42.0,
+    "v": 348,
+    "vr": 2.62,
+    "ds": 8.9,
+    "f": 3
   },
   "melee_duplicate": {
     "desc_fr": "Sur Coup Critique de base: 100% de chances de frapper deux fois lors d'une seule et même attaque",
@@ -813,7 +1221,19 @@
     "icon": "items/images/en/melee_duplicate.0ac0137e555cde39902706e96853dff9.webp",
     "components": [],
     "fusion_ratio": 21,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 6.0,
+    "p90": -26.8,
+    "v": 377,
+    "vr": 1.32,
+    "ds": 25.0,
+    "f": 3,
+    "p_max": 113.7,
+    "p90_max": -37.2,
+    "v_max": 110,
+    "vr_max": 1.31,
+    "ds_max": 5.3,
+    "f_max": 3
   },
   "blind_rage": {
     "desc_fr": "+99% Puissance de Pouvoir\n-55% Efficacité de Pouvoir",
@@ -822,7 +1242,19 @@
     "icon": "items/images/en/blind_rage.8afb6b5a3ea0f85680324004ff89ffa4.webp",
     "components": [],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 17.3,
+    "p90": -6.0,
+    "v": 387,
+    "vr": 1.01,
+    "ds": 66.0,
+    "f": 3,
+    "p_max": 69.9,
+    "p90_max": 0.9,
+    "v_max": 110,
+    "vr_max": 1.01,
+    "ds_max": 40.8,
+    "f_max": 3
   },
   "arcane_energize": {
     "desc_fr": "Sur Ramassage d'Énergie:\n60% de chances de restaurer 150 points d'Énergie à vous-même et aux alliés à moins de 15m\n15s de temps de recharge\n+1 Réanimation Arcane\n+1 Réanimation Arcane",
@@ -831,7 +1263,19 @@
     "icon": "items/images/en/arcane_energize.e5f85590ceb29db89c6753dfdf823485.png",
     "components": [],
     "fusion_ratio": 21,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 6.9,
+    "p90": -13.7,
+    "v": 423,
+    "vr": 1.05,
+    "ds": 0.0,
+    "f": 3,
+    "p_max": 117.1,
+    "p90_max": -19.0,
+    "v_max": 239,
+    "vr_max": 1.1,
+    "ds_max": 0.3,
+    "f_max": 3
   },
   "xaku_prime_set": {
     "desc_fr": "L'enfant de la guerre et du Néant renaît en or. Ce qui a été brisé un jour peut se relever plus fort que ce qui n'a jamais été endommagé.",
@@ -844,11 +1288,11 @@
         "n_fr": "Xaku Prime (Schéma)",
         "n_en": "Xaku Prime Blueprint",
         "qty": 1,
-        "p": 14.0,
-        "p90": -6.7,
-        "v": 144,
+        "p": 13.9,
+        "p90": -7.3,
+        "v": 145,
         "vr": 0.79,
-        "ds": 57.1,
+        "ds": 55.7,
         "f": 3
       },
       {
@@ -856,11 +1300,11 @@
         "n_fr": "Xaku Prime - Châssis (Schéma)",
         "n_en": "Xaku Prime Chassis Blueprint",
         "qty": 1,
-        "p": 4.3,
-        "p90": 22.9,
-        "v": 72,
-        "vr": 0.83,
-        "ds": 30.0,
+        "p": 4.4,
+        "p90": 25.7,
+        "v": 76,
+        "vr": 0.87,
+        "ds": 40.0,
         "f": 3
       },
       {
@@ -870,8 +1314,8 @@
         "qty": 1,
         "p": 3.2,
         "p90": -11.1,
-        "v": 44,
-        "vr": 0.73,
+        "v": 48,
+        "vr": 0.79,
         "ds": 20.0,
         "f": 3
       },
@@ -882,14 +1326,20 @@
         "qty": 1,
         "p": 4.6,
         "p90": 53.3,
-        "v": 93,
-        "vr": 1.0,
+        "v": 95,
+        "vr": 1.02,
         "ds": 80.0,
         "f": 3
       }
     ],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 27.6,
+    "p90": -0.4,
+    "v": 377,
+    "vr": 1.01,
+    "ds": 52.0,
+    "f": 3
   },
   "yareli_prime_set": {
     "desc_fr": "Waverider surgit, renaissant de l'écume de l'océan. Dans sa splendeur originelle de l'ère Orokin, elle incarne la vigueur éternelle de la jeunesse.",
@@ -902,11 +1352,11 @@
         "n_fr": "Yareli Prime (Schéma)",
         "n_en": "Yareli Prime Blueprint",
         "qty": 1,
-        "p": 2.3,
-        "p90": -25.8,
-        "v": 71,
-        "vr": 0.68,
-        "ds": 30.0,
+        "p": 2.2,
+        "p90": -29.0,
+        "v": 78,
+        "vr": 0.74,
+        "ds": 20.0,
         "f": 2
       },
       {
@@ -916,8 +1366,8 @@
         "qty": 1,
         "p": 2.1,
         "p90": -25.0,
-        "v": 31,
-        "vr": 0.67,
+        "v": 30,
+        "vr": 0.65,
         "ds": 55.0,
         "f": 3
       },
@@ -928,8 +1378,8 @@
         "qty": 1,
         "p": 8.3,
         "p90": -29.1,
-        "v": 151,
-        "vr": 0.75,
+        "v": 155,
+        "vr": 0.77,
         "ds": 15.0,
         "f": 3
       },
@@ -938,16 +1388,22 @@
         "n_fr": "Yareli Prime - Systèmes (Schéma)",
         "n_en": "Yareli Prime Systems Blueprint",
         "qty": 1,
-        "p": 10.3,
-        "p90": -23.7,
-        "v": 116,
-        "vr": 0.55,
-        "ds": 7.5,
+        "p": 10.2,
+        "p90": -24.4,
+        "v": 112,
+        "vr": 0.53,
+        "ds": 5.0,
         "f": 3
       }
     ],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 23.0,
+    "p90": -19.6,
+    "v": 378,
+    "vr": 1.22,
+    "ds": 22.2,
+    "f": 3
   },
   "transient_fortitude": {
     "desc_fr": "+55% Puissance de Pouvoir\n-27.5% Durée de Pouvoir",
@@ -956,7 +1412,19 @@
     "icon": "items/images/en/transient_fortitude.3f1838abe9df1b33a08128d4c01067a1.webp",
     "components": [],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 12.1,
+    "p90": -9.7,
+    "v": 375,
+    "vr": 1.12,
+    "ds": 42.0,
+    "f": 3,
+    "p_max": 66.1,
+    "p90_max": -3.9,
+    "v_max": 105,
+    "vr_max": 1.19,
+    "ds_max": 19.1,
+    "f_max": 3
   },
   "pistol_elementalist": {
     "desc_fr": "+90% de Dégâts d'Effet de Statut\n+60% de Vitesse de Recharge",
@@ -965,7 +1433,19 @@
     "icon": "items/images/en/pistol_elementalist.72e783c8460937ac2dc33aa1dfc203d6.webp",
     "components": [],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 9.9,
+    "p90": -1.0,
+    "v": 357,
+    "vr": 1.16,
+    "ds": 40.0,
+    "f": 3,
+    "p_max": 16.4,
+    "p90_max": -4.7,
+    "v_max": 87,
+    "vr_max": 2.37,
+    "ds_max": 55.0,
+    "f_max": 3
   },
   "gauss_prime_set": {
     "desc_fr": "Le vif-argent prend forme. Gauss Prime ne tolère aucune allusion à la défaite.",
@@ -980,8 +1460,8 @@
         "qty": 1,
         "p": 4.2,
         "p90": -19.2,
-        "v": 73,
-        "vr": 0.88,
+        "v": 74,
+        "vr": 0.9,
         "ds": 20.0,
         "f": 3
       },
@@ -992,8 +1472,8 @@
         "qty": 1,
         "p": 5.1,
         "p90": 0.0,
-        "v": 103,
-        "vr": 1.05,
+        "v": 96,
+        "vr": 0.98,
         "ds": 100.0,
         "f": 3
       },
@@ -1002,11 +1482,11 @@
         "n_fr": "Gauss Prime - Neuroptiques (Schéma)",
         "n_en": "Gauss Prime Neuroptics Blueprint",
         "qty": 1,
-        "p": 7.5,
-        "p90": -21.9,
-        "v": 120,
-        "vr": 0.85,
-        "ds": 25.0,
+        "p": 7.4,
+        "p90": -22.9,
+        "v": 113,
+        "vr": 0.8,
+        "ds": 20.0,
         "f": 3
       },
       {
@@ -1014,15 +1494,21 @@
         "n_fr": "Gauss Prime - Systèmes (Schéma)",
         "n_en": "Gauss Prime Systems Blueprint",
         "qty": 1,
-        "p": 22.9,
-        "p90": -22.6,
-        "v": 134,
-        "vr": 0.8,
-        "ds": 29.0,
+        "p": 23.0,
+        "p90": -22.3,
+        "v": 125,
+        "vr": 0.75,
+        "ds": 30.0,
         "f": 3
       }
     ],
     "fusion_ratio": null,
-    "expert_tips": []
+    "expert_tips": [],
+    "p": 46.3,
+    "p90": -16.7,
+    "v": 346,
+    "vr": 1.03,
+    "ds": 20.9,
+    "f": 3
   }
 }
